@@ -33,12 +33,12 @@ Color Forecast by Week
 Best Colors First
 Remove 'Until Next Year' Reports
 Popular Destinations
-Fading Peak
+Until Next Year
 Fond du Lac
 
 Peak Color Forecast: Fading Peak
 
-Fading Peak
+Until Next Year
 Green County
 
 Peak Color Forecast: 4th Week of October
@@ -50,12 +50,12 @@ Peak Color Forecast: 5th Week of October
 
 All Destinations 111
 Loading...
-75% Color
+Until Next Year
 Algoma
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/25/26 8:02 PM
+Updated: 12/9/26 2:07 PM
 
 Until Next Year
 Appleton (Fox Cities, Greater Appleton)
@@ -64,12 +64,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/10/26 4:17 PM
 
-Fading Peak
+Until Next Year
 Ashland
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/28/26 6:12 PM
+Updated: 12/9/26 2:05 PM
 
 Until Next Year
 Baraboo Area
@@ -78,12 +78,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/2/26 9:24 AM
 
-Fading Peak
+Until Next Year
 Barron County
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/14/26 11:13 AM
+Updated: 12/9/26 2:05 PM
 
 Until Next Year
 Bayfield
@@ -120,26 +120,26 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/2/26 10:22 AM
 
-100% Color
+Until Next Year
 Blue Mounds
 
 Peak Color Forecast: 1st Week of November
 
-Updated: 11/4/26 10:38 AM
+Updated: 12/9/26 2:05 PM
 
-Fading Peak
+Until Next Year
 Boulder Junction
 
 Peak Color Forecast: 1st Week of October
 
-Updated: 10/16/26 4:19 PM
+Updated: 12/9/26 2:04 PM
 
-100% Color
+Until Next Year
 Burnett County
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/31/26 8:41 AM
+Updated: 12/9/26 2:05 PM
 
 Until Next Year
 Cable Area
@@ -148,12 +148,12 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 10/28/26 10:14 AM
 
-Fading Peak
+Until Next Year
 Calumet County
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/29/26 2:41 PM
+Updated: 12/9/26 2:04 PM
 
 Until Next Year
 Cassville
@@ -162,12 +162,12 @@ Peak Color Forecast:
 
 Updated: 11/18/26 11:41 AM
 
-100% Color
+Until Next Year
 Chippewa County
 
 Peak Color Forecast: Fading Peak
 
-Updated: 10/21/26 2:34 PM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Clark County
@@ -176,19 +176,19 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 11/3/26 11:29 AM
 
-Fading Peak
+Until Next Year
 Crandon
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/16/26 9:12 AM
+Updated: 12/9/26 2:04 PM
 
-Fading Peak
+Until Next Year
 Delafield
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/3/26 8:21 AM
+Updated: 12/9/26 1:51 PM
 
 Until Next Year
 Dodge County
@@ -197,12 +197,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/7/26 11:49 AM
 
-75% Color
+Until Next Year
 Dodgeville
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/21/26 9:53 AM
+Updated: 12/9/26 2:08 PM
 
 Until Next Year
 Door County
@@ -211,12 +211,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 10/30/26 8:54 AM
 
-Fading Peak
+Until Next Year
 Eagle River
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/14/26 1:04 PM
+Updated: 12/9/26 2:04 PM
 
 Until Next Year
 Eau Claire
@@ -239,33 +239,33 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 10/26/26 12:18 PM
 
-Fading Peak
+Until Next Year
 Fond du Lac
 
 Peak Color Forecast: Fading Peak
 
-Updated: 11/9/26 10:36 AM
+Updated: 12/9/26 2:04 PM
 
-Fading Peak
+Until Next Year
 Fort Atkinson
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/28/26 2:09 PM
+Updated: 12/9/26 2:04 PM
 
-100% Color
+Until Next Year
 Fountain City
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/29/26 11:33 AM
+Updated: 12/9/26 2:05 PM
 
-95% Color
+Until Next Year
 Gays Mills
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 10/26/26 6:49 AM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Green Bay
@@ -274,19 +274,19 @@ Peak Color Forecast: 4th Week of October
 
 Updated: 11/10/26 12:44 PM
 
-Fading Peak
+Until Next Year
 Green County
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/4/26 8:26 AM
+Updated: 12/9/26 2:01 PM
 
-95% Color
+Until Next Year
 Green Lake
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 10/28/26 3:59 PM
+Updated: 12/9/26 2:07 PM
 
 Until Next Year
 Hawkins
@@ -323,33 +323,33 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/4/26 2:02 PM
 
-Fading Peak
+Until Next Year
 Janesville
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 11/4/26 9:14 AM
+Updated: 12/9/26 2:00 PM
 
-Fading Peak
+Until Next Year
 Jefferson
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/13/26 9:22 AM
+Updated: 12/9/26 2:00 PM
 
-Fading Peak
+Until Next Year
 Johnson Creek
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/29/26 12:33 PM
+Updated: 12/9/26 2:01 PM
 
-100% Color
+Until Next Year
 Juneau County
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/21/26 9:36 AM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Kewaunee County
@@ -358,12 +358,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/5/26 9:51 AM
 
-100% Color
+Until Next Year
 Kickapoo Valley Reserve
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/26/26 6:53 AM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 La Crosse
@@ -386,12 +386,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/2/26 10:23 AM
 
-Fading Peak
+Until Next Year
 Lafayette County
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/12/26 8:52 AM
+Updated: 12/9/26 2:00 PM
 
 Until Next Year
 Lake Geneva
@@ -421,12 +421,12 @@ Peak Color Forecast: 1st Week of November
 
 Updated: 11/24/26 10:15 AM
 
-100% Color
+Until Next Year
 Manitowish Waters
 
 Peak Color Forecast: 1st Week of October
 
-Updated: 10/9/26 1:01 PM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Manitowoc
@@ -456,26 +456,26 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 10/28/26 9:31 AM
 
-95% Color
+Until Next Year
 Marquette County
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/26/26 6:51 AM
+Updated: 12/9/26 2:07 PM
 
-Fading Peak
+Until Next Year
 Marshfield
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/20/26 1:15 PM
+Updated: 12/9/26 2:00 PM
 
-100% Color
+Until Next Year
 Medford
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/13/26 1:57 PM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Menominee County
@@ -484,12 +484,12 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 11/4/26 2:43 PM
 
-Fading Peak
+Until Next Year
 Menomonie Area
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/14/26 8:09 AM
+Updated: 12/9/26 1:52 PM
 
 Until Next Year
 Mercer
@@ -498,12 +498,12 @@ Peak Color Forecast: 1st Week of October
 
 Updated: 10/28/26 10:17 AM
 
-Fading Peak
+Until Next Year
 Middleton
 
 Peak Color Forecast: Fading Peak
 
-Updated: 11/9/26 9:50 AM
+Updated: 12/9/26 1:52 PM
 
 Until Next Year
 Milwaukee
@@ -512,19 +512,19 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 12/7/26 12:40 PM
 
-75% Color
+Until Next Year
 Mineral Point
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/23/26 8:53 AM
+Updated: 12/9/26 2:07 PM
 
-Fading Peak
+Until Next Year
 Minocqua
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/22/26 1:32 PM
+Updated: 12/9/26 1:53 PM
 
 Until Next Year
 Minong
@@ -540,47 +540,47 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 10/28/26 1:58 PM
 
-Fading Peak
+Until Next Year
 Mukwonago
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/16/26 12:08 PM
+Updated: 12/9/26 1:52 PM
 
-75% Color
+Until Next Year
 New Richmond
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/21/26 8:13 AM
+Updated: 12/9/26 2:07 PM
 
-Fading Peak
+Until Next Year
 Oak Creek
 
 Peak Color Forecast: 1st Week of November
 
-Updated: 11/16/26 4:10 PM
+Updated: 12/9/26 2:00 PM
 
-100% Color
+Until Next Year
 Oconomowoc
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 10/30/26 9:56 AM
+Updated: 12/9/26 2:06 PM
 
-Fading Peak
+Until Next Year
 Oconto County
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/23/26 12:36 PM
+Updated: 12/9/26 2:00 PM
 
-90% Color
+Until Next Year
 Oshkosh
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/28/26 1:57 PM
+Updated: 12/9/26 2:07 PM
 
 Until Next Year
 Ozaukee County
@@ -610,19 +610,19 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 11/3/26 9:16 AM
 
-Fading Peak
+Until Next Year
 Pierce County
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/25/26 2:46 PM
+Updated: 12/9/26 1:53 PM
 
-Fading Peak
+Until Next Year
 Platteville
 
 Peak Color Forecast: At Peak
 
-Updated: 11/18/26 10:15 AM
+Updated: 12/9/26 1:53 PM
 
 Until Next Year
 Pleasant Prairie
@@ -631,12 +631,12 @@ Peak Color Forecast:
 
 Updated: 12/2/26 4:21 PM
 
-100% Color
+Until Next Year
 Plymouth
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/30/26 2:59 PM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Polk County
@@ -645,12 +645,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/13/26 1:00 PM
 
-95% Color
+Until Next Year
 Port Washington
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/3/26 12:05 PM
+Updated: 12/9/26 2:06 PM
 
 Until Next Year
 Portage
@@ -659,12 +659,12 @@ Peak Color Forecast: Fading Peak
 
 Updated: 11/4/26 2:43 PM
 
-Fading Peak
+Until Next Year
 Pringle Nature Center at Bristol Woods County Park
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 11/5/26 12:21 PM
+Updated: 12/9/26 1:52 PM
 
 Until Next Year
 Racine County
@@ -673,12 +673,12 @@ Peak Color Forecast: 4th Week of October
 
 Updated: 11/24/26 11:14 AM
 
-Fading Peak
+Until Next Year
 Retzer Nature Center
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/3/26 1:11 PM
+Updated: 12/9/26 1:51 PM
 
 Until Next Year
 Rhinelander Area
@@ -687,33 +687,33 @@ Peak Color Forecast: 1st Week of October
 
 Updated: 10/26/26 8:51 AM
 
-Fading Peak
+Until Next Year
 Richland County
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 11/6/26 1:51 PM
+Updated: 12/9/26 1:53 PM
 
-Fading Peak
+Until Next Year
 Rome
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 11/3/26 11:58 AM
+Updated: 12/9/26 1:53 PM
 
-Fading Peak
+Until Next Year
 Rusk County
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/12/26 1:43 PM
+Updated: 12/9/26 1:53 PM
 
-50% Color
+Until Next Year
 Sauk Prairie Area
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/21/26 10:27 AM
+Updated: 12/9/26 2:08 PM
 
 Until Next Year
 Shawano
@@ -729,12 +729,12 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 10/19/26 10:32 AM
 
-Fading Peak
+Until Next Year
 St. Germain
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 10/15/26 8:34 AM
+Updated: 12/9/26 1:53 PM
 
 Until Next Year
 Stevens Point Area
@@ -743,12 +743,12 @@ Peak Color Forecast: 3rd Week of October
 
 Updated: 11/6/26 7:09 PM
 
-Fading Peak
+Until Next Year
 Superior
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/27/26 9:55 AM
+Updated: 12/9/26 1:53 PM
 
 Until Next Year
 Three Lakes Area
@@ -757,12 +757,12 @@ Peak Color Forecast: 1st Week of October
 
 Updated: 10/28/26 3:58 PM
 
-Fading Peak
+Until Next Year
 Tomah
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/28/26 4:30 PM
+Updated: 12/9/26 1:52 PM
 
 Until Next Year
 Tomahawk
@@ -771,19 +771,19 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 10/15/26 3:58 PM
 
-95% Color
+Until Next Year
 Trempealeau County
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/26/26 6:50 AM
+Updated: 12/9/26 2:07 PM
 
-Fading Peak
+Until Next Year
 Vernon County
 
 Peak Color Forecast: 3rd Week of October
 
-Updated: 10/29/26 10:57 AM
+Updated: 12/9/26 1:52 PM
 
 Until Next Year
 Washington County
@@ -806,26 +806,26 @@ Peak Color Forecast: 2nd Week of October
 
 Updated: 10/28/26 12:38 PM
 
-100% Color
+Until Next Year
 West Bend
 
 Peak Color Forecast: 4th Week of October
 
-Updated: 10/22/26 12:14 PM
+Updated: 12/9/26 2:06 PM
 
-90% Color
+Until Next Year
 Wild Rose
 
 Peak Color Forecast: 5th Week of October
 
-Updated: 10/21/26 9:37 AM
+Updated: 12/9/26 2:07 PM
 
-Fading Peak
+Until Next Year
 Wisconsin Rapids Area
 
 Peak Color Forecast: 2nd Week of October
 
-Updated: 11/9/26 11:07 AM
+Updated: 12/9/26 1:52 PM
 
 0%
 25%
